@@ -1,0 +1,10 @@
+httpx
+keyboard
+pyautogui
+pyperclip
+opencv-python
+numpy
+Pillow
+openai
+easyocr
+pyuac; sys_platform == "win32"
